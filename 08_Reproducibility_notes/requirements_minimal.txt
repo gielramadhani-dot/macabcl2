@@ -1,0 +1,10 @@
+pandas
+numpy
+scikit-learn
+rdkit
+matplotlib
+networkx
+openpyxl
+torch
+torch-geometric
+jupyter
