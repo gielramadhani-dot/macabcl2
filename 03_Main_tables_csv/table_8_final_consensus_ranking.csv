@@ -1,0 +1,4 @@
+Ligand,Docking rank,MD rank,GNN prediction rank,AD code,Docking affinity (kcal/mol),GNN consensus pActivity,Final consensus score,Final rank
+Venetoclax,1,2,1,3,-9.093,9.295,0.825,1
+Macaflavone II,2,1,3,1,-7.540,5.755,0.388,2
+Macaflavone I,3,3,2,1,-7.479,6.193,0.050,3

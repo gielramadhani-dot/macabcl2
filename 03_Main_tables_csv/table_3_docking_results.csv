@@ -1,0 +1,4 @@
+Ligand,Binding affinity (kcal/mol),Strict valid poses,Target contact residues,Off-target contact ratio,Docking rank,DeltaE_dock_ref (kcal/mol)
+Venetoclax,-9.093,20,12,0.455,1,0.000
+Macaflavone II,-7.540,18,8,0.385,2,1.553
+Macaflavone I,-7.479,18,8,0.385,3,1.614

@@ -1,0 +1,4 @@
+Model,Split,N,MAE,RMSE,R2,Pearson r,Spearman rho
+GIN-GNN,Test,477,0.600,0.856,0.683,0.827,0.827
+Morgan RF,Test,477,0.514,0.730,0.770,0.883,0.872
+Morgan Ridge,Test,477,0.649,0.882,0.664,0.836,0.830
